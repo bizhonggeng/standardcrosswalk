@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>中国与印度电机能效标准的四条实质差异｜GB 18613 vs IS 12615</title>
+<meta name="description" content="数值同源但合规做法不同：8极电机印度不管、印度允许变频器降级、IS 12615:2011 已废止、测试方法已变更。逐条说明影响。">
+<link rel="canonical" href="https://standards.example.com/facts.html">
+<meta property="og:title" content="中国与印度电机能效标准的四条实质差异｜GB 18613 vs IS 12615">
+<meta property="og:description" content="数值同源但合规做法不同：8极电机印度不管、印度允许变频器降级、IS 12615:2011 已废止、测试方法已变更。逐条说明影响。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://standards.example.com/facts.html">
+<style>
+:root{--bg:#0b0f14;--panel:#131920;--line:#1e2a36;--tx:#dbe4ee;--dim:#8394a8;
+--acc:#4ec9b0;--warn:#e0a33e;--bad:#e06c75;--mono:ui-monospace,SFMono-Regular,Menlo,monospace}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--tx);font:16px/1.7 -apple-system,"Segoe UI","Noto Sans SC",sans-serif;
+padding:0 20px 80px;max-width:900px;margin:0 auto}
+header{padding:44px 0 28px;border-bottom:1px solid var(--line);margin-bottom:34px}
+h1{font-size:31px;line-height:1.3;letter-spacing:-.4px;font-weight:650}
+h2{font-size:21px;margin:44px 0 14px;font-weight:620;letter-spacing:-.2px}
+h3{font-size:17px;margin:26px 0 10px;color:var(--acc);font-weight:600}
+p{margin:13px 0;color:#c3cfdd}
+a{color:var(--acc);text-decoration:none;border-bottom:1px solid transparent}
+a:hover{border-bottom-color:var(--acc)}
+.lead{font-size:18px;color:#a8b8c9;margin:16px 0 0}
+.meta{color:var(--dim);font-size:13px;margin-top:14px;font-family:var(--mono)}
+table{width:100%;border-collapse:collapse;margin:20px 0;font-size:14px;font-family:var(--mono)}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line)}
+th{color:var(--dim);font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.6px}
+tbody tr:hover{background:var(--panel)}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.diff{color:var(--warn)}
+.same{color:var(--dim)}
+.box{background:var(--panel);border-left:3px solid var(--acc);padding:16px 20px;margin:22px 0;border-radius:0 6px 6px 0}
+.box.warn{border-left-color:var(--warn)}
+.box.bad{border-left-color:var(--bad)}
+.box p{margin:8px 0}
+code{font-family:var(--mono);background:var(--panel);padding:2px 6px;border-radius:3px;font-size:13px}
+pre{background:var(--panel);padding:16px;border-radius:6px;overflow-x:auto;margin:16px 0}
+pre code{background:none;padding:0}
+ul,ol{margin:14px 0 14px 22px}
+li{margin:7px 0;color:#c3cfdd}
+.nav{font-size:14px;color:var(--dim);margin-top:22px}
+.nav a{margin-right:16px}
+footer{margin-top:70px;padding-top:24px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
+.tag{display:inline-block;background:var(--panel);border:1px solid var(--line);padding:2px 9px;
+border-radius:20px;font-size:12px;color:var(--dim);margin-right:7px;font-family:var(--mono)}
+.q{font-size:24px;line-height:1.35;margin-bottom:10px}
+.answer{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px 24px;margin:22px 0}
+.answer strong{color:var(--acc)}
+</style>
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "中国 GB 18613-2020 和印度 IS 12615 的电机能效限值一样吗？", "acceptedAnswer": {"@type": "Answer", "text": "数值基本一致。逐格核对 66 个数字，60 格完全相同；仅 0.37 kW 与 0.55 kW 两档不同，且印度标准在这两档表中自标为 under consideration and subject to review（暂定待审）。两国均源自 IEC 60034-30。"}}, {"@type": "Question", "name": "8 极电机在印度有能效要求吗？", "acceptedAnswer": {"@type": "Answer", "text": "IS 12615:2011 只覆盖 2、4、6 极，不包含 8 极。中国 GB 18613-2020 表 1 包含 8 极能效等级要求。因此 8 极电机在中国有能效门槛，在印度无对应要求。"}}, {"@type": "Question", "name": "IE3 电机配变频器使用时，印度是否允许按 IE2 验收？", "acceptedAnswer": {"@type": "Answer", "text": "是。IS 12615:2011 第 17.5 条规定：IE2/IE3 电机配变频器（VFD）使用时，效率可降一级。GB 18613-2020 无对应让步条款。"}}, {"@type": "Question", "name": "IS 12615:2011 还有效吗？", "acceptedAnswer": {"@type": "Answer", "text": "已废止。IS 12615 已先后被 2018 版和 2026 版替代。IS 12615:2026 对标 IEC 60034-30-1:2014，测试方法改为 IS/IEC 60034-2-1:2024。按 2011 版完成的认证在印度市场可能已不成立。"}}]}</script>
+</head>
+<body>
+
+<header>
+<h1>条款差异：中国 GB 18613-2020 ↔ 印度 IS 12615</h1>
+<p class="lead">数值相同的部分不必再看，这里只列会改变实际做法的条款差异。</p>
+<div class="nav"><a href="/">← 返回对照表</a><a href="/data.html">数据文件</a></div>
+</header>
+
+<div class="answer">
+<p><strong>两国能效限值同源，但以下四条会让同一台电机在两地的合规做法不同。</strong>
+其中影响最大的是变频器降级条款与标准版本时效。</p>
+</div>
+
+
+<div class="box">
+<h3>1. 变频器（VFD）场景</h3>
+<p><strong>中国：</strong>GB 18613-2020 未设降级条款</p>
+<p><strong>印度：</strong>IS 12615:2011 第17.5条：IE2/IE3 电机配 VFD 时可降一级（IE3→IE2）</p>
+<p><strong>影响：</strong>同一台 IE3 电机，在印度配变频器可能只需满足 IE2；中国无此让步</p>
+<p class="meta">出处：IS 12615:2011 §17.5</p>
+</div>
+<div class="box warn">
+<h3>2. 测试方法版本</h3>
+<p><strong>中国：</strong>GB/T 755-2019、GB/T 5171.1-2014 容差</p>
+<p><strong>印度：</strong>IS 15999(Part 2/Sec 1):2023 → 2026版改为 IS/IEC 60034-2-1:2024</p>
+<p><strong>影响：</strong>同一台机的实测效率会因测试方法版本不同而不同</p>
+<p class="meta">出处：IS 12615:2026 前言</p>
+</div>
+<div class="box">
+<h3>3. 标准版本有效期</h3>
+<p><strong>中国：</strong>2021-06-01 实施，现行</p>
+<p><strong>印度：</strong>2011版已被 2018、2026 版替代；2026版对标 IEC 60034-30-1:2014</p>
+<p><strong>影响：</strong>按 2011 版做的认证，在印度市场可能已失效</p>
+<p class="meta">出处：BIS SOM_May2026.pdf</p>
+</div>
+<div class="box warn">
+<h3>4. 8 极电机</h3>
+<p><strong>中国：</strong>覆盖 8 极（表1 第4组）</p>
+<p><strong>印度：</strong>2011 版只到 6 极</p>
+<p><strong>影响：</strong>8 极电机在印度无对应能效要求</p>
+<p class="meta">出处：GB 18613 表1 / IS 12615 表1-3</p>
+</div>
+
+<h2>为什么这些差异比数值更重要</h2>
+<p>数值相同意味着：一份测试报告的数据本身，在两地都能对上。</p>
+<p>但合规不只看数值。它看的是：</p>
+<ul>
+<li>你的机型是否在该标准的覆盖范围内（8 极？0.12 kW？）</li>
+<li>你的使用场景是否触发了降级条款（配变频器？）</li>
+<li>你的认证是否基于当前有效版本（2011 还是 2026？）</li>
+<li>你的测试是否用当前有效方法（IS 15999 还是 IEC 60034-2-1:2024？）</li>
+</ul>
+<p><strong>这四项里任何一项不符，数值再对也不成立。</strong></p>
+
+<h2>进一步阅读</h2>
+<p><a href="/">→ 完整限值对照表</a> · <a href="/data.html">→ 结构化数据</a> ·
+<a href="/method.html">→ 方法与局限</a></p>
+
+<footer>
+<p>Standards Crosswalk · 数据来自标准原文 PDF 逐表解析，每格可回溯到原文行号。</p>
+<p style="margin-top:8px">本站数据用于合规参考，不构成认证结论。以标准官方最新版本为准。</p>
+</footer>
+</body>
+</html>

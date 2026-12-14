@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://standards.example.com/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://standards.example.com/facts.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://standards.example.com/data.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://standards.example.com/method.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://standards.example.com/en/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://standards.example.com/en/facts.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://standards.example.com/en/faq.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://standards.example.com/en/q/8-pole-motor-india.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://standards.example.com/en/q/vfd-ie3-india.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://standards.example.com/en/q/is-12615-2011-valid.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://standards.example.com/en/q/gb18613-vs-iec.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://standards.example.com/en/q/motor-efficiency-scope-china-india.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://standards.example.com/en/q/how-data-was-built.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>
