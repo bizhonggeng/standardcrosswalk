@@ -40,10 +40,10 @@
 
 ## 页面
 
-- [跨标准对照表](https://standards.example.com/): 完整限值对照与三处实质差异
-- [条款差异](https://standards.example.com/facts.html): 变频器降级、版本时效、极数覆盖
-- [结构化数据](https://standards.example.com/data.html): JSON 下载与字段说明
-- [方法与局限](https://standards.example.com/method.html): 做法、归因流程、已知边界
+- [跨标准对照表](https://standardcrosswalk.wwxx.uk/): 完整限值对照与三处实质差异
+- [条款差异](https://standardcrosswalk.wwxx.uk/facts.html): 变频器降级、版本时效、极数覆盖
+- [结构化数据](https://standardcrosswalk.wwxx.uk/data.html): JSON 下载与字段说明
+- [方法与局限](https://standardcrosswalk.wwxx.uk/method.html): 做法、归因流程、已知边界
 
 ## 局限
 
@@ -57,6 +57,6 @@ IEC 原文未取得；条款未做逐条映射。不构成认证结论。
 
 ## English
 
-- [Comparison](https://standards.example.com/en/): identical limits, three substantive differences
-- [FAQ](https://standards.example.com/en/faq.html): 8-pole scope, VFD concession, edition validity
-- [Clause differences](https://standards.example.com/en/facts.html)
+- [Comparison](https://standardcrosswalk.wwxx.uk/en/): identical limits, three substantive differences
+- [FAQ](https://standardcrosswalk.wwxx.uk/en/faq.html): 8-pole scope, VFD concession, edition validity
+- [Clause differences](https://standardcrosswalk.wwxx.uk/en/facts.html)
