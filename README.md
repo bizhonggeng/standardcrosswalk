@@ -25,15 +25,25 @@ llms.txt                                            plain-text fact list for AI 
 
 ## Key findings
 
-| | China GB 18613-2020 | India IS 12615:2011 |
+| | China GB 18613-2020 | India IS 12615:2018 |
 |---|---|---|
 | Grade compared | Grade 3 (MEPS) | IE3 |
-| Values | 60 of 66 cells identical | |
-| Differing cells | 6 — all in 0.37/0.55 kW rows, which India footnotes as provisional | |
-| Pole coverage | 2/4/6/**8** | 2/4/6 |
-| Power range | 0.12–1000 kW | 0.37–375 kW |
-| VFD concession | none | one class lower allowed (§17.5) |
-| Edition | 2021-06-01, current | 2011 superseded by 2018, 2026 |
+| Comparable values | 103 | |
+| Identical | 103 | |
+| Differing | 0 | |
+| Power range | 0.12–1000 kW | 0.12–1000 kW |
+| Poles | 2/4/6/8 | 2/4/6/8 |
+| Grades | 1 / 2 / 3 级 | IE2 / IE3 / IE4 |
+| IEC alignment declared | No (only GB/T refs) | Yes (IEC 60034-30-1:2014) |
+
+**Grade equivalence (measured, cell by cell):**
+- GB Grade 3 = IE3 — 103/103 cells identical
+- GB Grade 2 = IE4 — 101/103 cells identical
+- GB Grade 1 — above IE4, does not match public IE5 reference; undetermined
+
+The real differences are not in values but in **edition validity** (India revised twice
+in two years), **test method** (2026 edition moved to IS/IEC 60034-2-1:2024), and
+**grade architecture** (China's 3-grade system does not map one-to-one onto IE classes).
 
 Full table: see `index.html` or `en/index.html`.
 
@@ -46,21 +56,25 @@ Full table: see `index.html` or `en/index.html`.
    before declaring a standards difference
 5. Record scope gaps separately
 
-**A real failure worth keeping on record:** an early comparison reported 49 value
-differences. All 49 were false positives from an error in the reference table.
-After correction, the six remaining differences all traced to India's own
-footnote. A comparison without attribution would have produced a confident,
-completely wrong conclusion.
+**A retraction worth keeping on record:** the first published version compared against
+India's **2011** edition and reported six value differences, 8-pole motors unregulated in
+India, and a narrower Indian power range. Obtaining the **2018** edition invalidated all three:
+it had already widened the range to 0.12–1000 kW, added 8-pole coverage, and set the
+0.37/0.55 kW values to the same figures China uses. The six "differences" were the 2011
+edition's own provisional values, footnoted "under consideration and subject to review."
+
+The entire site was rewritten. This record stays because it shows how the data is checked.
 
 ## Limitations
 
 - One product category: three-phase induction motors
 - Two markets: China, India. EU/IEC, US NEMA MG1, Japan JIS, Brazil not done
-- IS 12615:2018 and :2026 full texts not obtained — only the BIS revision notice
-- IEC 60034-30-1:2014 text not obtained; "same source" is inferred from value
+- **IEC 60034-30-1:2014 text not obtained** — the "same source" claim is inferred from value
   agreement, not verified clause by clause
+- IS 12615:2026 full text not obtained — only the BIS revision notice
+- GB Grade 1 to IE5 correspondence undetermined
 - Clause differences come from reading the text, not a formal clause mapping
-- **Not a certification opinion.** Verify against the current official edition
+- **Not a certification opinion.**
 
 ## Data licence
 

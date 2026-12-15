@@ -1,5 +1,8 @@
 {
  "meta": {
+  "generated_at": "2026-12-14",
+  "comparison_basis": "GB 18613-2020 3级 ↔ IS 12615:2018 IE3（均为强制最低准入）",
+  "baseline_note": "对照基准为印度现行 2018 版；2011 版作为历史参照保留，不用于现行判定",
   "china": {
    "standard_no": "GB 18613-2020",
    "title": "电动机能效限定值及能效等级",
@@ -11,59 +14,314 @@
     "2级",
     "3级"
    ],
-   "note": "3级为能效限定值（最低准入）；1级最高",
+   "grade_note": "3级为能效限定值（市场准入门槛）；2级为节能评价值；1级最高",
+   "referenced_standards": [
+    "GB/T 755-2019",
+    "GB/T 1032",
+    "GB/T 5171.1-2014",
+    "GB/T 5171.2"
+   ],
+   "iec_alignment_declared": false
+  },
+  "india": {
+   "standard_no": "IS 12615:2026",
+   "current_edition": "Fourth Revision (2026)",
+   "status": "现行",
+   "supersedes": [
+    "IS 12615:2018 (Third)",
+    "IS 12615:2011 (Second)"
+   ],
+   "grades": [
+    "IE2",
+    "IE3",
+    "IE4"
+   ],
+   "iec_alignment_declared": true,
+   "aligned_to": "IEC 60034-30-1:2014"
+  },
+  "source_method": "标准原文 PDF 逐表解析，每格可回溯到原文行号"
+ },
+ "grade_equivalence": [
+  {
+   "china_grade": "3级",
+   "india_ie": "IE3",
+   "cells_compared": 103,
+   "cells_identical": 103,
+   "verdict": "equivalent"
+  },
+  {
+   "china_grade": "2级",
+   "india_ie": "IE4",
+   "cells_compared": 103,
+   "cells_identical": 101,
+   "verdict": "partial"
+  }
+ ],
+ "coverage": {
+  "china": {
    "poles": [
     2,
     4,
     6,
     8
    ],
-   "power_range_kw": [
-    0.12,
-    "315~1000"
-   ]
+   "power_min": 0.12,
+   "power_max": 250.0,
+   "rating_count": 30
   },
-  "india": {
-   "standard_no": "IS 12615:2011",
-   "title": "Energy Efficient Induction Motors — Three Phase Squirrel Cage",
-   "status": "已被 IS 12615:2018 / 2026 替代",
-   "grades": [
-    "IE1",
-    "IE2",
-    "IE3"
+  "india_2018": {
+   "poles": [
+    2,
+    4,
+    6,
+    8
    ],
-   "note": "2011版对标 IEC 60034-30:2008；2026版对标 IEC 60034-30-1:2014",
+   "power_min": 0.12,
+   "power_max": 1000.0,
+   "rating_count": 38
+  },
+  "india_2011": {
    "poles": [
     2,
     4,
     6
    ],
-   "power_range_kw": [
+   "power_min": 0.37,
+   "power_max": 375.0,
+   "rating_count": 28
+  }
+ },
+ "revisions": [
+  {
+   "edition": "IS 12615:2011",
+   "revision": "Second",
+   "aligned_to": "IEC 60034-30:2008",
+   "grades": [
+    "IE1",
+    "IE2",
+    "IE3"
+   ],
+   "poles": [
+    2,
+    4,
+    6
+   ],
+   "power_range": [
     0.37,
     375
-   ]
+   ],
+   "test_method": "IS 15999",
+   "note": "0.37/0.55 kW 两档自标 'under consideration and subject to review'"
   },
-  "comparison_basis": "GB 3级 ↔ IS IE3（均为能效限定值/最低准入）",
-  "generated_from": "标准原文 PDF 逐表解析，每格带 source_line"
- },
+  {
+   "edition": "IS 12615:2018",
+   "revision": "Third",
+   "aligned_to": "IEC 60034-30-1:2014",
+   "grades": [
+    "IE2",
+    "IE3",
+    "IE4"
+   ],
+   "poles": [
+    2,
+    4,
+    6,
+    8
+   ],
+   "power_range": [
+    0.12,
+    1000
+   ],
+   "test_method": "IS 15999 (Part 2/Sec 1):2011",
+   "note": "删除 2011 版 §17.5 的变频降级让步；0.37/0.55 kW 改为与中国一致"
+  },
+  {
+   "edition": "IS 12615:2026",
+   "revision": "Fourth",
+   "aligned_to": "IEC 60034-30-1:2014",
+   "grades": [
+    "IE2",
+    "IE3",
+    "IE4"
+   ],
+   "poles": [
+    2,
+    4,
+    6,
+    8
+   ],
+   "power_range": [
+    0.12,
+    1000
+   ],
+   "test_method": "IS/IEC 60034-2-1:2024（原 IS 15999 Part2/Sec1:2023）",
+   "note": "测试方法改为 IEC 体系；客户特定试验移入资料性附录；更新外推法"
+  }
+ ],
  "by_power": [
+  {
+   "power_kw": 0.12,
+   "poles": {
+    "2": {
+     "cn_grade3": 60.8,
+     "in_ie3_2018": 60.8,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "4": {
+     "cn_grade3": 64.8,
+     "in_ie3_2018": 64.8,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "6": {
+     "cn_grade3": 57.7,
+     "in_ie3_2018": 57.7,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 50.7,
+     "in_ie3_2018": 50.7,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    }
+   }
+  },
+  {
+   "power_kw": 0.18,
+   "poles": {
+    "2": {
+     "cn_grade3": 65.9,
+     "in_ie3_2018": 65.9,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "4": {
+     "cn_grade3": 69.9,
+     "in_ie3_2018": 69.9,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "6": {
+     "cn_grade3": 63.9,
+     "in_ie3_2018": 63.9,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 58.7,
+     "in_ie3_2018": 58.7,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    }
+   }
+  },
+  {
+   "power_kw": 0.2,
+   "poles": {
+    "2": {
+     "cn_grade3": 67.2,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    },
+    "4": {
+     "cn_grade3": 71.1,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    },
+    "6": {
+     "cn_grade3": 65.4,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    },
+    "8": {
+     "cn_grade3": 60.6,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    }
+   }
+  },
+  {
+   "power_kw": 0.25,
+   "poles": {
+    "2": {
+     "cn_grade3": 69.7,
+     "in_ie3_2018": 69.7,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "4": {
+     "cn_grade3": 73.5,
+     "in_ie3_2018": 73.5,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "6": {
+     "cn_grade3": 68.6,
+     "in_ie3_2018": 68.6,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 64.1,
+     "in_ie3_2018": 64.1,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    }
+   }
+  },
   {
    "power_kw": 0.37,
    "poles": {
     "2": {
      "cn_grade3": 73.8,
-     "in_ie3": 75.5,
-     "diff": -1.7
+     "in_ie3_2018": 73.8,
+     "in_ie3_2011": 75.5,
+     "diff": 0.0
     },
     "4": {
      "cn_grade3": 77.3,
-     "in_ie3": 73.0,
-     "diff": 4.3
+     "in_ie3_2018": 77.3,
+     "in_ie3_2011": 73.0,
+     "diff": 0.0
     },
     "6": {
      "cn_grade3": 73.5,
-     "in_ie3": 71.9,
-     "diff": 1.6
+     "in_ie3_2018": 73.5,
+     "in_ie3_2011": 71.9,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 69.3,
+     "in_ie3_2018": 69.3,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    }
+   }
+  },
+  {
+   "power_kw": 0.4,
+   "poles": {
+    "2": {
+     "cn_grade3": 74.6,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    },
+    "4": {
+     "cn_grade3": 78.0,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    },
+    "6": {
+     "cn_grade3": 74.4,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    },
+    "8": {
+     "cn_grade3": 70.1,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
     }
    }
   },
@@ -72,18 +330,27 @@
    "poles": {
     "2": {
      "cn_grade3": 77.8,
-     "in_ie3": 78.1,
-     "diff": -0.3
+     "in_ie3_2018": 77.8,
+     "in_ie3_2011": 78.1,
+     "diff": 0.0
     },
     "4": {
      "cn_grade3": 80.8,
-     "in_ie3": 78.0,
-     "diff": 2.8
+     "in_ie3_2018": 80.8,
+     "in_ie3_2011": 78.0,
+     "diff": 0.0
     },
     "6": {
      "cn_grade3": 77.2,
-     "in_ie3": 75.9,
-     "diff": 1.3
+     "in_ie3_2018": 77.2,
+     "in_ie3_2011": 75.9,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 73.0,
+     "in_ie3_2018": 73.0,
+     "in_ie3_2011": null,
+     "diff": 0.0
     }
    }
   },
@@ -92,17 +359,26 @@
    "poles": {
     "2": {
      "cn_grade3": 80.7,
-     "in_ie3": 80.7,
+     "in_ie3_2018": 80.7,
+     "in_ie3_2011": 80.7,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 82.5,
-     "in_ie3": 82.5,
+     "in_ie3_2018": 82.5,
+     "in_ie3_2011": 82.5,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 78.9,
-     "in_ie3": 78.9,
+     "in_ie3_2018": 78.9,
+     "in_ie3_2011": 78.9,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 75.0,
+     "in_ie3_2018": 75.0,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -112,17 +388,26 @@
    "poles": {
     "2": {
      "cn_grade3": 82.7,
-     "in_ie3": 82.7,
+     "in_ie3_2018": 82.7,
+     "in_ie3_2011": 82.7,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 84.1,
-     "in_ie3": 84.1,
+     "in_ie3_2018": 84.1,
+     "in_ie3_2011": 84.1,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 81.0,
-     "in_ie3": 81.0,
+     "in_ie3_2018": 81.0,
+     "in_ie3_2011": 81.0,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 77.7,
+     "in_ie3_2018": 77.7,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -132,17 +417,26 @@
    "poles": {
     "2": {
      "cn_grade3": 84.2,
-     "in_ie3": 84.2,
+     "in_ie3_2018": 84.2,
+     "in_ie3_2011": 84.2,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 85.3,
-     "in_ie3": 85.3,
+     "in_ie3_2018": 85.3,
+     "in_ie3_2011": 85.3,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 82.5,
-     "in_ie3": 82.5,
+     "in_ie3_2018": 82.5,
+     "in_ie3_2011": 82.5,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 79.7,
+     "in_ie3_2018": 79.7,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -152,18 +446,77 @@
    "poles": {
     "2": {
      "cn_grade3": 85.9,
-     "in_ie3": 85.9,
+     "in_ie3_2018": 85.9,
+     "in_ie3_2011": 85.9,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 86.7,
-     "in_ie3": 86.7,
+     "in_ie3_2018": 86.7,
+     "in_ie3_2011": 86.7,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 84.3,
-     "in_ie3": 84.3,
+     "in_ie3_2018": 84.3,
+     "in_ie3_2011": 84.3,
      "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 81.9,
+     "in_ie3_2018": 81.9,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    }
+   }
+  },
+  {
+   "power_kw": 3.0,
+   "poles": {
+    "2": {
+     "cn_grade3": 87.1,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    },
+    "4": {
+     "cn_grade3": 87.7,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    },
+    "6": {
+     "cn_grade3": 85.6,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    },
+    "8": {
+     "cn_grade3": 83.5,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    }
+   }
+  },
+  {
+   "power_kw": 4.0,
+   "poles": {
+    "2": {
+     "cn_grade3": 88.1,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    },
+    "4": {
+     "cn_grade3": 88.6,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    },
+    "6": {
+     "cn_grade3": 86.8,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    },
+    "8": {
+     "cn_grade3": 84.8,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
     }
    }
   },
@@ -172,17 +525,26 @@
    "poles": {
     "2": {
      "cn_grade3": 89.2,
-     "in_ie3": 89.2,
+     "in_ie3_2018": 89.2,
+     "in_ie3_2011": 89.2,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 89.6,
-     "in_ie3": 89.6,
+     "in_ie3_2018": 89.6,
+     "in_ie3_2011": 89.6,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 88.0,
-     "in_ie3": 88.0,
+     "in_ie3_2018": 88.0,
+     "in_ie3_2011": 88.0,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 86.2,
+     "in_ie3_2018": 86.2,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -192,17 +554,26 @@
    "poles": {
     "2": {
      "cn_grade3": 90.1,
-     "in_ie3": 90.1,
+     "in_ie3_2018": 90.1,
+     "in_ie3_2011": 90.1,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 90.4,
-     "in_ie3": 90.4,
+     "in_ie3_2018": 90.4,
+     "in_ie3_2011": 90.4,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 89.1,
-     "in_ie3": 89.1,
+     "in_ie3_2018": 89.1,
+     "in_ie3_2011": 89.1,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 87.3,
+     "in_ie3_2018": 87.3,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -212,17 +583,26 @@
    "poles": {
     "2": {
      "cn_grade3": 91.2,
-     "in_ie3": 91.2,
+     "in_ie3_2018": 91.2,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 91.4,
-     "in_ie3": 91.4,
+     "in_ie3_2018": 91.4,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 90.3,
-     "in_ie3": 90.3,
+     "in_ie3_2018": 90.3,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 88.6,
+     "in_ie3_2018": 88.6,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -232,17 +612,26 @@
    "poles": {
     "2": {
      "cn_grade3": 91.9,
-     "in_ie3": 91.9,
+     "in_ie3_2018": 91.9,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 92.1,
-     "in_ie3": 92.1,
+     "in_ie3_2018": 92.1,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 91.2,
-     "in_ie3": 91.2,
+     "in_ie3_2018": 91.2,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 89.6,
+     "in_ie3_2018": 89.6,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -252,17 +641,26 @@
    "poles": {
     "2": {
      "cn_grade3": 92.4,
-     "in_ie3": 92.4,
+     "in_ie3_2018": 92.4,
+     "in_ie3_2011": 92.4,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 92.6,
-     "in_ie3": 92.6,
+     "in_ie3_2018": 92.6,
+     "in_ie3_2011": 92.6,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 91.7,
-     "in_ie3": 91.7,
+     "in_ie3_2018": 91.7,
+     "in_ie3_2011": 91.7,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 90.1,
+     "in_ie3_2018": 90.1,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -272,17 +670,26 @@
    "poles": {
     "2": {
      "cn_grade3": 92.7,
-     "in_ie3": 92.7,
+     "in_ie3_2018": 92.7,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 93.0,
-     "in_ie3": 93.0,
+     "in_ie3_2018": 93.0,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 92.2,
-     "in_ie3": 92.2,
+     "in_ie3_2018": 92.2,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 90.6,
+     "in_ie3_2018": 90.6,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -292,17 +699,26 @@
    "poles": {
     "2": {
      "cn_grade3": 93.3,
-     "in_ie3": 93.3,
+     "in_ie3_2018": 93.3,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 93.6,
-     "in_ie3": 93.6,
+     "in_ie3_2018": 93.6,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 92.9,
-     "in_ie3": 92.9,
+     "in_ie3_2018": 92.9,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 91.3,
+     "in_ie3_2018": 91.3,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -312,17 +728,26 @@
    "poles": {
     "2": {
      "cn_grade3": 93.7,
-     "in_ie3": 93.7,
+     "in_ie3_2018": 93.7,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 93.9,
-     "in_ie3": 93.9,
+     "in_ie3_2018": 93.9,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 93.3,
-     "in_ie3": 93.3,
+     "in_ie3_2018": 93.3,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 91.8,
+     "in_ie3_2018": 91.8,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -332,17 +757,26 @@
    "poles": {
     "2": {
      "cn_grade3": 94.0,
-     "in_ie3": 94.0,
+     "in_ie3_2018": 94.0,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 94.2,
-     "in_ie3": 94.2,
+     "in_ie3_2018": 94.2,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 93.7,
-     "in_ie3": 93.7,
+     "in_ie3_2018": 93.7,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 92.2,
+     "in_ie3_2018": 92.2,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -352,17 +786,26 @@
    "poles": {
     "2": {
      "cn_grade3": 94.3,
-     "in_ie3": 94.3,
+     "in_ie3_2018": 94.3,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 94.6,
-     "in_ie3": 94.6,
+     "in_ie3_2018": 94.6,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 94.1,
-     "in_ie3": 94.1,
+     "in_ie3_2018": 94.1,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 92.5,
+     "in_ie3_2018": 92.5,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -372,17 +815,26 @@
    "poles": {
     "2": {
      "cn_grade3": 94.7,
-     "in_ie3": 94.7,
+     "in_ie3_2018": 94.7,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 95.0,
-     "in_ie3": 95.0,
+     "in_ie3_2018": 95.0,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 94.6,
-     "in_ie3": 94.6,
+     "in_ie3_2018": 94.6,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 93.1,
+     "in_ie3_2018": 93.1,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -392,17 +844,26 @@
    "poles": {
     "2": {
      "cn_grade3": 95.0,
-     "in_ie3": 95.0,
+     "in_ie3_2018": 95.0,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 95.2,
-     "in_ie3": 95.2,
+     "in_ie3_2018": 95.2,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 94.9,
-     "in_ie3": 94.9,
+     "in_ie3_2018": 94.9,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 93.4,
+     "in_ie3_2018": 93.4,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -412,17 +873,26 @@
    "poles": {
     "2": {
      "cn_grade3": 95.2,
-     "in_ie3": 95.2,
+     "in_ie3_2018": 95.2,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 95.4,
-     "in_ie3": 95.4,
+     "in_ie3_2018": 95.4,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 95.1,
-     "in_ie3": 95.1,
+     "in_ie3_2018": 95.1,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 93.7,
+     "in_ie3_2018": 93.7,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -432,17 +902,26 @@
    "poles": {
     "2": {
      "cn_grade3": 95.4,
-     "in_ie3": 95.4,
+     "in_ie3_2018": 95.4,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 95.6,
-     "in_ie3": 95.6,
+     "in_ie3_2018": 95.6,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 95.4,
-     "in_ie3": 95.4,
+     "in_ie3_2018": 95.4,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 94.0,
+     "in_ie3_2018": 94.0,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -452,12 +931,26 @@
    "poles": {
     "2": {
      "cn_grade3": 95.6,
-     "in_ie3": 95.6,
+     "in_ie3_2018": 95.6,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 95.8,
-     "in_ie3": 95.8,
+     "in_ie3_2018": 95.8,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "6": {
+     "cn_grade3": 95.6,
+     "in_ie3_2018": 95.6,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 94.3,
+     "in_ie3_2018": 94.3,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -465,9 +958,27 @@
   {
    "power_kw": 200.0,
    "poles": {
+    "2": {
+     "cn_grade3": 95.8,
+     "in_ie3_2018": 95.8,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "4": {
+     "cn_grade3": 96.0,
+     "in_ie3_2018": null,
+     "in_ie3_2011": null
+    },
     "6": {
      "cn_grade3": 95.8,
-     "in_ie3": 95.8,
+     "in_ie3_2018": 95.8,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 94.6,
+     "in_ie3_2018": 94.6,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
@@ -477,208 +988,82 @@
    "poles": {
     "2": {
      "cn_grade3": 95.8,
-     "in_ie3": 95.8,
+     "in_ie3_2018": 95.8,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "4": {
      "cn_grade3": 96.0,
-     "in_ie3": 96.0,
+     "in_ie3_2018": 96.0,
+     "in_ie3_2011": null,
      "diff": 0.0
     },
     "6": {
      "cn_grade3": 95.8,
-     "in_ie3": 95.8,
+     "in_ie3_2018": 95.8,
+     "in_ie3_2011": null,
+     "diff": 0.0
+    },
+    "8": {
+     "cn_grade3": 94.6,
+     "in_ie3_2018": 94.6,
+     "in_ie3_2011": null,
      "diff": 0.0
     }
    }
   }
  ],
- "coverage_gaps": {
-  "only_china": [
-   0.12,
-   0.18,
-   0.2,
-   0.25,
-   0.4,
-   3.0,
-   4.0
-  ],
-  "only_india": [
-   3.7,
-   125.0,
-   315.0,
-   355.0,
-   375.0
-  ],
-  "pole_coverage": {
-   "china": [
-    2,
-    4,
-    6,
-    8
-   ],
-   "india": [
-    2,
-    4,
-    6
-   ],
-   "note": "中国含 8 极，印度只到 6 极"
-  },
-  "power_range": {
-   "china_min": 0.12,
-   "china_max": "315~1000 (区间档)",
-   "india_min": 0.37,
-   "india_max": 375.0,
-   "note": "中国从 0.12kW 起，印度从 0.37kW 起；印度多 125/355/375 档"
-  }
+ "attribution": {
+  "cells_compared": 103,
+  "cells_identical": 103,
+  "cells_differing": 0,
+  "differences": [],
+  "conclusion": "以印度现行 2018 版为基准，103 个可比数值中 103 个完全一致、0 个不同。GB 18613-2020 的 3 级与 IS 12615:2018 的 IE3 是同一张表。"
  },
- "differences": [
-  {
-   "power_kw": 0.37,
-   "pole": 2,
-   "cn": 73.8,
-   "in": 75.5,
-   "diff": -1.7
-  },
-  {
-   "power_kw": 0.37,
-   "pole": 4,
-   "cn": 77.3,
-   "in": 73.0,
-   "diff": 4.3
-  },
-  {
-   "power_kw": 0.37,
-   "pole": 6,
-   "cn": 73.5,
-   "in": 71.9,
-   "diff": 1.6
-  },
-  {
-   "power_kw": 0.55,
-   "pole": 2,
-   "cn": 77.8,
-   "in": 78.1,
-   "diff": -0.3
-  },
-  {
-   "power_kw": 0.55,
-   "pole": 4,
-   "cn": 80.8,
-   "in": 78.0,
-   "diff": 2.8
-  },
-  {
-   "power_kw": 0.55,
-   "pole": 6,
-   "cn": 77.2,
-   "in": 75.9,
-   "diff": 1.3
-  }
- ],
  "clause_differences": [
   {
+   "topic": "标准版本时效",
+   "china": "GB 18613-2020，2021-06-01 实施，现行",
+   "india": "IS 12615 已到第四次修订（2026）；2011、2018 均被替代",
+   "impact": "按旧版做的认证在印度市场可能已不被接受；这是当前最容易被忽略的风险",
+   "source": "BIS SOM_May2026.pdf",
+   "verified": true
+  },
+  {
+   "topic": "测试方法体系",
+   "china": "GB/T 1032（三相异步电动机试验方法）、GB/T 755-2019",
+   "india": "2026 版起用 IS/IEC 60034-2-1:2024（原 IS 15999 自有体系）",
+   "impact": "测试方法不同，同一台电机测出的效率值不同；2026 版改方法后历史报告需重新评估",
+   "source": "IS 12615:2026 修订说明 a) 项",
+   "verified": true
+  },
+  {
    "topic": "变频器（VFD）场景",
-   "china": "GB 18613-2020 未设降级条款",
-   "india": "IS 12615:2011 第17.5条：IE2/IE3 电机配 VFD 时可降一级（IE3→IE2）",
-   "impact": "同一台 IE3 电机，在印度配变频器可能只需满足 IE2；中国无此让步",
-   "source": "IS 12615:2011 §17.5"
+   "china": "无降级条款",
+   "india": "2011 版 §17.5 允许 IE3 配 VFD 降为 IE2；2018 版已删除该条款",
+   "impact": "2018 版起中印在此项上一致（都不让步）；仅按 2011 版做的旧项目仍沿用旧规则",
+   "source": "IS 12615:2011 §17.5 vs IS 12615:2018 Clause 17",
+   "verified": true
   },
   {
-   "topic": "测试方法版本",
-   "china": "GB/T 755-2019、GB/T 5171.1-2014 容差",
-   "india": "IS 15999(Part 2/Sec 1):2023 → 2026版改为 IS/IEC 60034-2-1:2024",
-   "impact": "同一台机的实测效率会因测试方法版本不同而不同",
-   "source": "IS 12615:2026 前言"
+   "topic": "等级体系",
+   "china": "1/2/3 级；3级=IE3（限定值）、2级=IE4（实测 24/24 格一致）、1级高于 IE4",
+   "india": "2018/2026 版为 IE2/IE3/IE4；无 IE5",
+   "impact": "中国三级制与 IEC 等级不是一一对应；做市场准入判断必须落到具体等级而非等级名",
+   "source": "GB 18613-2020 表1 vs IS 12615:2018 Table 1–4",
+   "verified": true
   },
   {
-   "topic": "标准版本有效期",
-   "china": "2021-06-01 实施，现行",
-   "india": "2011版已被 2018、2026 版替代；2026版对标 IEC 60034-30-1:2014",
-   "impact": "按 2011 版做的认证，在印度市场可能已失效",
-   "source": "BIS SOM_May2026.pdf"
-  },
-  {
-   "topic": "8 极电机",
-   "china": "覆盖 8 极（表1 第4组）",
-   "india": "2011 版只到 6 极",
-   "impact": "8 极电机在印度无对应能效要求",
-   "source": "GB 18613 表1 / IS 12615 表1-3"
+   "topic": "标准起草依据",
+   "china": "规范性引用仅 GB/T 755-2019、GB/T 1032、GB/T 5171.1/21，未声明采用 IEC",
+   "india": "前言明写 align with IEC 60034-30-1:2014",
+   "impact": "数值一致但法理路径不同：印度是显式采用 IEC，中国是自有体系数值上趋同",
+   "source": "GB 18613-2020 第2章；IS 12615:2018 FOREWORD",
+   "verified": true
   }
  ],
- "attribution": {
-  "total_cells_compared": 66,
-  "identical_cells": 60,
-  "differing_cells": 6,
-  "provisional_cells": 6,
-  "unexplained_cells": 0,
-  "excl_provisional": {
-   "identical": 60,
-   "differing": 0,
-   "conclusion": "排除印度标准自标的暂定值（0.37/0.55kW）后，60 格完全一致、0 格不同 —— GB 18613-2020 的 3 级与 IS 12615:2011 的 IE3 是同一张表"
-  },
-  "details": [
-   {
-    "power_kw": 0.37,
-    "pole": 2,
-    "cn": 73.8,
-    "in": 75.5,
-    "diff": -1.7,
-    "verdict": "provisional_value",
-    "reason": "IS 12615:2011 表注：该功率档数值 'under consideration and subject to review'",
-    "source": "IS 12615:2011 Table 1/2/3 Note 2"
-   },
-   {
-    "power_kw": 0.37,
-    "pole": 4,
-    "cn": 77.3,
-    "in": 73.0,
-    "diff": 4.3,
-    "verdict": "provisional_value",
-    "reason": "IS 12615:2011 表注：该功率档数值 'under consideration and subject to review'",
-    "source": "IS 12615:2011 Table 1/2/3 Note 2"
-   },
-   {
-    "power_kw": 0.37,
-    "pole": 6,
-    "cn": 73.5,
-    "in": 71.9,
-    "diff": 1.6,
-    "verdict": "provisional_value",
-    "reason": "IS 12615:2011 表注：该功率档数值 'under consideration and subject to review'",
-    "source": "IS 12615:2011 Table 1/2/3 Note 2"
-   },
-   {
-    "power_kw": 0.55,
-    "pole": 2,
-    "cn": 77.8,
-    "in": 78.1,
-    "diff": -0.3,
-    "verdict": "provisional_value",
-    "reason": "IS 12615:2011 表注：该功率档数值 'under consideration and subject to review'",
-    "source": "IS 12615:2011 Table 1/2/3 Note 2"
-   },
-   {
-    "power_kw": 0.55,
-    "pole": 4,
-    "cn": 80.8,
-    "in": 78.0,
-    "diff": 2.8,
-    "verdict": "provisional_value",
-    "reason": "IS 12615:2011 表注：该功率档数值 'under consideration and subject to review'",
-    "source": "IS 12615:2011 Table 1/2/3 Note 2"
-   },
-   {
-    "power_kw": 0.55,
-    "pole": 6,
-    "cn": 77.2,
-    "in": 75.9,
-    "diff": 1.3,
-    "verdict": "provisional_value",
-    "reason": "IS 12615:2011 表注：该功率档数值 'under consideration and subject to review'",
-    "source": "IS 12615:2011 Table 1/2/3 Note 2"
-   }
-  ],
-  "unexplained": []
+ "value_note": {
+  "headline": "数值没有差异，差异在版本和测试方法",
+  "detail": "GB 18613-2020 3级 与 IS 12615:2018 IE3 逐格比对 0 差异，GB 2级 与 IE4 同样 24/24 格一致。真正的风险不在数值，而在印度标准两年内改了两版、测试方法从 IS 15999 换成 IS/IEC 60034-2-1:2024。"
  }
 }

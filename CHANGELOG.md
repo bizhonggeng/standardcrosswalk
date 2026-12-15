@@ -1,17 +1,51 @@
 # Changelog
 
-## 2026-12-14 — first release
+## 2026-12-14 (v2) — 修正版：以印度现行 2018 版为基准，此前三处结论作废
 
-Initial dataset: three-phase induction motors, China vs India.
+**这是一次结论整体推翻后的重写，不是增量更新。**
 
-- GB 18613-2020 Table 1 parsed: 31 ratings × 4 poles × 3 grades = 372 values
-- IS 12615:2011 Tables 1–3 parsed: 28 ratings × 3 poles × 3 grades = 252 values
-- Cell-by-cell comparison: 66 comparisons, 60 identical, 6 differing
-- All 6 differences attributed to India's provisional-value footnote (0.37/0.55 kW)
-- Four clause-level differences documented (VFD concession, edition validity,
-  pole coverage, test method)
-- Bilingual site (Chinese / English) with six answered FAQ pages
-- llms.txt and schema.org JSON-LD (Dataset, FAQPage, QAPage) for AI engines
+### 作废的结论（v1 基于 IS 12615:2011，该版已被替代）
 
-Known gaps at this release: IS 12615:2018/:2026 texts; IEC 60034-30-1:2014 text;
-all markets other than China and India.
+| v1 的说法 | 实际情况 |
+|---|---|
+| 中印有 6 处数值差异（0.37/0.55 kW） | 2018 版已改为与中国一致；那 6 处是 2011 版自标的暂定值 |
+| 中国管 8 极，印度不管 | 2018 版 Table 4 已纳入 8 极（0.12–1000 kW） |
+| 中国覆盖 0.12–1000 kW，印度 0.37–375 kW | 2018 版起两岸范围相同（0.12–1000 kW） |
+| 印度 IE3 配变频器可按 IE2 收货 | 该条款（§17.5）在 2018 版中已删除 |
+
+### v2 的正确结论
+
+- GB 18613-2020 **3 级** ≡ IS 12615:2018 **IE3**：103 个可比数值，**103 个完全一致，0 个不同**
+- GB **2 级** ≡ IE4：103 格中 101 格一致
+- GB **1 级**：高于 IE4，与公开 IE5 参考值不符，对应关系未确定
+- 真正的差异在**版本时效、测试方法、等级制度、法律依据**，不在数值
+
+### 新增数据
+
+- `is12615_2018.json` — IS 12615:2018 表 1–4 全量（38 档 × 4 极 × IE2/IE3/IE4 = 456 值）
+- `crosswalk.json` 重建：`grade_equivalence`（等级对应实测）、`revisions`（三版沿革）、
+  `coverage`（三版覆盖范围）
+- 发现并记录：印度 2018 前言明写对齐 IEC 60034-30-1:2014；中国规范性引用只有 GB/T，未引 IEC
+
+### 解析过程中修复的四个 bug（都会产生"看起来正常"的假数据）
+
+1. 跨页表格 `(Concluded)` 被当成表结束 → 丢掉一半行
+2. 千位空格 `1 000.0` 被读成 `1` → 凭空造出 1 kW 档
+3. 换行错位的行（只有功率无数值）→ 该档丢失
+4. 行号缺右括号 `vii` → 严格匹配漏行
+
+### 站点
+
+- 中英双站全部重写；旧问答「8 极中国管印度不管」前提失效，已重写为「2018 版已纳入 8 极」
+- 新增问答：`is-12615-2011-valid`（我的 2011 版认证还有效吗）
+- 方法页公开记录这次结论推翻，作为数据可信度的说明
+
+## 2026-12-14 (v1) — 首次发布（结论已被 v2 取代）
+
+- GB 18613-2020 表 1 解析：30 档 × 4 极 × 3 级
+- IS 12615:2011 表 1–3 解析：28 档 × 3 极 × 3 级
+- 66 格比对，60 一致 6 不同（**全部归因错误**，见 v2）
+- 中英双语站 + 六个问答页
+- llms.txt + schema.org JSON-LD
+
+**v1 的对照基准选错了**（用已被替代的 2011 版），保留记录以说明校验过程。
